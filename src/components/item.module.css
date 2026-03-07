@@ -1,9 +1,13 @@
 .itemContainer{
     display: flex;
-    padding: 10px;
-    margin-top: 50px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    align-items: center;
+    gap: 20px;
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
     border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
 
 }
 .imageContainer{
@@ -13,9 +17,10 @@
 
 }
 .image{
-    max-width: 100%;
-    height: auto;
-    border-radius: 20px;
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+
 }
 .nameContainer{
     margin-left: 50px;

@@ -17,7 +17,9 @@ export default function FoodDetails({foodId}){
         }
         fetchFood()
     }, [foodId])
-    return <div>
+    return <div className={styles.mainContainer}>
+        
+        
         <div className={styles.recipeCard}><h1 className={styles.recipeName}>{food.title}</h1>
         {food.image && (
     <img className={styles.recipeImage} src={food.image} alt="" />)}
